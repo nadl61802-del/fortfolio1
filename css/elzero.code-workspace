@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "elzero",
+			"path": ".."
+		},
+		{
+			"name": "devly",
+			"path": "../../devly"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "devly"
+	}
+}
